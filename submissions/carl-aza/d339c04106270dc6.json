@@ -1,0 +1,25 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.5.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "d339c04106270dc6",
+  "machine": {
+    "os": "Linux 6.18.58.1-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "cpu": "Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz",
+    "cores": 4
+  },
+  "started": "2026-12-27T21:07:58Z",
+  "recorded": "2027-01-02T13:02:04Z",
+  "busy_seconds": 486056,
+  "modules_compiled": 416,
+  "bitmap_b64": "H4sIAAAAAAAC/+3YvU7CUBTA8VuopiREGhMJkYVEnsEwyX0EHsHRzZGwmGtcfAQm4+js5EZfgZkBNlZGYyDHCq2WxtKWhIDx/0uanLb3trmnH6e3SgEAAAAAAAAAAAAAAAAAAAAAAAAAcrIL5AAHczdu0ccsuzWydxie1Mk0AAAAAPzd2aLRtqoVExsH/zn8Bl5l1d4+du62PHM1tu6+LWTwIe25eNOeWGp61HntlP7Z5dDm7NybuSo2Gb9W7yJS95fxwws3LQCEnLB8qdFi3JW5BCVM+8uz43zHv5U0d+0QtUg91OknLkdi6ypeWO2Mv2InybvcHWTLhEPXq8hYqYmNjLJg/XwIbPqquGkumwcbvMdy//7UDy4rX6VtIretjLkp5h7eRRDMpM2jASBVY22Csxt53mRPSVUG+2bUJxVheFWLVQAA",
+  "olean_digest": "f5d892799492520f63e86041d833519e597d77beb9e79008dc3527cfd0e25620",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false,
+  "display_name": "Carl Aza"
+}
